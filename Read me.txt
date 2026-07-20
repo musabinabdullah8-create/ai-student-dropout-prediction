@@ -1,0 +1,21 @@
+💡 Simplified Version for Future Use
+ activation command, you can use this sequence :
+
+powershell
+# Option 1: Two simple commands
+.venv\Scripts\activate
+streamlit run main.py
+
+# Option 2: One combined command (Windows)
+& .venv\Scripts\Activate.ps1 && streamlit run main.py
+
+# Option 3: Direct Python call
+python -m streamlit run main.py  # Works even without activating venv first
+
+powershell
+# 1. Press Ctrl+C to stop the current app
+# 2. Type this to restart:
+streamlit run main.py
+
+ app is now running at http://localhost:8501 open that URL in any web browser to see your student dropout prediction application OR
+Link on Hoisted Website : https://group9aicdhd4fdrjrrhrrdwfks96q.streamlit.app/
