@@ -18,4 +18,4 @@ powershell
 streamlit run main.py
 
  app is now running at http://localhost:8501 open that URL in any web browser to see your student dropout prediction application OR
-Link on Hoisted Website : https://group9aicdhd4fdrjrrhrrdwfks96q.streamlit.app/
+Link on Hoisted Website : https://ai-student-dropout-prediction-6gmixqpavemjysr5nhb8tq.streamlit.app/
